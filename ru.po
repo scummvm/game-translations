@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Prince\n"
 "Report-Msgid-Bugs-To: scummvm-devel@lists.scummvm.org\n"
 "POT-Creation-Date: 2018-04-17 19:53+0100\n"
-"PO-Revision-Date: 2026-09-19 07:05+0000\n"
+"PO-Revision-Date: 2026-12-13 10:39+0000\n"
 "Last-Translator: Sergei Titarev <ajoura@yandex.ru>\n"
 "Language-Team: Russian <https://translations.scummvm.org/projects/prince/"
 "prince/ru/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.7.1\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: dialog0001.txt:1
 msgid "HERO: Przeppp... raszam..."
@@ -11681,7 +11681,7 @@ msgstr "Дверь - Ведёт в дальнюю часть храма."
 
 #: mob.lst:31004
 msgid "ambona - Chwała na wysokości."
-msgstr "Кафедра - Слава в вышних."
+msgstr "Кафедра - Пересядь выше,|и будет тебе честь."
 
 #: mob.lst:31005
 msgid "ławy - Puste.+Niestety."
